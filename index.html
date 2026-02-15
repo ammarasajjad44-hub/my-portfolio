@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ammara Sajjad - Portfolio</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <!-- AOS - Animate On Scroll -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <div class="navbar-brand">AS</div>
+      <button class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content" data-aos="fade-up">
+      <h1 class="hero-title">Ammara Sajjad</h1>
+      <p class="hero-subtitle">Mathematics Student | AI & Machine Learning Enthusiast</p>
+      <p class="hero-description">
+        Passionate about applying advanced analytical techniques to solve real-world problems through 
+        data-driven insights and machine learning innovation.
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+        <a href="#projects" class="btn btn-secondary">View My Work</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-down">About Me</h2>
+      <div class="about-content" data-aos="fade-up">
+        <p>
+          I am a Mathematics student with a strong passion for Artificial Intelligence, Machine Learning, 
+          and Business Intelligence. I am driven by the desire to transform complex data into actionable insights 
+          and develop intelligent solutions that address real-world challenges. My background in mathematics provides 
+          me with a solid foundation for understanding advanced analytical techniques and algorithms, which I actively 
+          apply in my projects and learning endeavors.
+        </p>
+        <p>
+          I enjoy solving intricate problems using data analytics and machine learning methodologies. With each project, 
+          I strive to enhance my technical skills and deepen my understanding of how data can drive strategic decisions 
+          in modern organizations.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="education" id="education">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-down">Education</h2>
+      <div class="education-container" data-aos="fade-up">
+        <div class="education-item">
+          <div class="education-header">
+            <h3>Bachelor of Science in Mathematics</h3>
+            <p class="institution">Bahauddin Zakariya University, Multan, Pakistan</p>
+          </div>
+          <div class="coursework">
+            <h4>Relevant Coursework:</h4>
+            <ul class="coursework-list">
+              <li>Business Intelligence & Data Analytics</li>
+              <li>Artificial Intelligence & Machine Learning</li>
+              <li>Deep Learning & Neural Networks</li>
+              <li>Statistics & Probability</li>
+              <li>Cryptography & Game Theory</li>
+              <li>Algorithms & Optimization</li>
+              <li>Fuzzy Logic & Decision Systems</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-down">Skills</h2>
+      
+      <div class="skills-grid" data-aos="fade-up">
+        <!-- Technical Skills -->
+        <div class="skill-category">
+          <h3 class="skill-category-title">Technical Skills</h3>
+          <div class="skill-list">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Excel</span>
+            <span class="skill-tag">Data Analysis</span>
+            <span class="skill-tag">Dashboard Design</span>
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="skill-category">
+          <h3 class="skill-category-title">Soft Skills</h3>
+          <div class="skill-list">
+            <span class="skill-tag">Problem Solving</span>
+            <span class="skill-tag">Logical Thinking</span>
+            <span class="skill-tag">Critical Thinking</span>
+            <span class="skill-tag">Teamwork</span>
+            <span class="skill-tag">Time Management</span>
+          </div>
+        </div>
+
+        <!-- Languages -->
+        <div class="skill-category">
+          <h3 class="skill-category-title">Languages</h3>
+          <div class="skill-list">
+            <span class="skill-tag">Urdu</span>
+            <span class="skill-tag">English</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-down">Featured Projects</h2>
+      
+      <div class="projects-container" data-aos="fade-up">
+        <div class="project-card">
+          <div class="project-header">
+            <h3>Stock Market Forecasting Using Machine Learning</h3>
+            <span class="project-status">Final Year Project</span>
+          </div>
+          <div class="project-description">
+            <p>
+              A comprehensive machine learning project that applies predictive modeling techniques to forecast stock market trends. 
+              The project incorporates advanced data preprocessing methods, feature engineering, and multiple machine learning algorithms 
+              to achieve accurate market predictions. Interactive visualizations provide insights into model performance and market patterns.
+            </p>
+          </div>
+          <div class="project-details">
+            <div class="project-aspect">
+              <strong>Predictive Modeling:</strong> Implemented various ML algorithms for time series forecasting
+            </div>
+            <div class="project-aspect">
+              <strong>Data Preprocessing:</strong> Cleaned and transformed large financial datasets
+            </div>
+            <div class="project-aspect">
+              <strong>Visualization:</strong> Created interactive dashboards to present insights
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-down">Get In Touch</h2>
+      
+      <div class="contact-content" data-aos="fade-up">
+        <div class="contact-info">
+          <h3>Let's Connect</h3>
+          <p>I'm always interested in hearing about new opportunities and interesting projects. Feel free to reach out!</p>
+          
+          <div class="contact-methods">
+            <div class="contact-method">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:Ammarasajjad44@gmail.com">Ammarasajjad44@gmail.com</a>
+              </div>
+            </div>
+            
+            <div class="contact-method">
+              <i class="fas fa-linkedin"></i>
+              <div>
+                <h4>LinkedIn</h4>
+                <a href="https://www.linkedin.com/in/ammara-sajjad-8676013a8" target="_blank">ammara-sajjad-8676013a8</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2026 Ammara Sajjad. All rights reserved.</p>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/ammara-sajjad-8676013a8" target="_blank" title="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="mailto:Ammarasajjad44@gmail.com" title="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <!-- Main Script -->
+  <script src="script.js"></script>
+  
+  <script>
+    AOS.init({
+      easing: 'ease-in-out',
+      delay: 100,
+      duration: 800,
+      offset: 100
+    });
+    window.addEventListener('load', AOS.refresh);
+  </script>
+</body>
+</html>
