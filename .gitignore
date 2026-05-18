@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+
+# Data files
+data/*.csv
+*.xlsx
+
+# Model files
+models/*.pkl
+*.pickle
+
+# Results
+results/*.png
+results/*.jpg
+results/*.csv
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
